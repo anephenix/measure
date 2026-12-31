@@ -11,12 +11,7 @@ export type DateUnit =
   | 'millisecond';
 
 export type TargetStat =
-  | 'mean'
-  | 'median'
-  | 'mode'
-  | 'variance'
-  | 'stdev'
-  | 'zscore';
+  'mean' | 'median' | 'mode' | 'variance' | 'stdev' | 'zscore';
 export type TargetOperator = '>' | '<' | '>=' | '<=' | '=';
 
 export interface Target {
